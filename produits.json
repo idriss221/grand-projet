@@ -1,0 +1,29 @@
+{
+  "patisserie": [
+    { "nom": "Croissant artisanal", "prix": 1500, "image": "https://i.pinimg.com/736x/d4/b8/fb/d4b8fb8ab6d198fff7a3e3ad68ea0f26.jpg" },
+    { "nom": "Tarte aux fruits", "prix": 4500, "image": "https://i.pinimg.com/736x/a8/19/8f/a8198f255dcaed0206b559659e56b81e.jpg" },
+    { "nom": "Macarons (boîte)", "prix": 3000, "image": "https://i.pinimg.com/1200x/83/bf/5f/83bf5fc5f2470e8603d4fcff2517d0fe.jpg" },
+    { "nom": "Gâteau au chocolat", "prix": 2500, "image": "https://i.pinimg.com/736x/f6/8d/b4/f68db4481fa724e2bae8250cdceb7023.jpg" },
+    { "nom": "Mille-feuille", "prix": 3500, "image": "https://i.pinimg.com/1200x/83/7a/db/837adbeb9a9159c5974f5d4b20b46435.jpg" },
+    { "nom": "Éclair vanille", "prix": 3000, "image": "https://i.pinimg.com/1200x/cd/cd/a4/cdcda476ac2766900c3990c403b31cbd.jpg" }
+  ],
+  "glace": [
+    { "nom": "Glace vanille", "prix": 1000, "image": "https://i.pinimg.com/1200x/37/01/ae/3701ae8bb4df372060ed2b810c0bc0a7.jpg" },
+    { "nom": "Glace chocolat", "prix": 1000, "image": "https://i.pinimg.com/736x/cb/2c/ac/cb2cacba6d3da5ddce930294370e6c2d.jpg" },
+    { "nom": "Glace fraise", "prix": 1200, "image": "https://i.pinimg.com/736x/9b/65/e6/9b65e6c72db18798492f5ecdbea70f0c.jpg" }
+  ],
+  "pizzeria": [
+    { "nom": "Pizza Margherita", "prix": 4000, "image": "https://i.pinimg.com/1200x/87/d3/dc/87d3dc0225d21869daf72e1f9a198ba4.jpg" },
+    { "nom": "Pizza 4 fromages", "prix": 5000, "image": "https://i.pinimg.com/736x/d4/4e/6e/d44e6ee4fcbbc88e04434a2478048d55.jpg" },
+    { "nom": "Pizza pepperoni", "prix": 4500, "image": "https://i.pinimg.com/736x/8e/df/38/8edf38e06ec23680c2249ad67a671a5e.jpg" }
+  ],
+  "fastfood": [
+    { "nom": "Burger classique", "prix": 2500, "image": "https://i.pinimg.com/736x/12/19/2b/12192b9312b0e6f39b3c038638dff455.jpg" },
+    { "nom": "Frites", "prix": 1000, "image": "https://i.pinimg.com/1200x/c4/3c/7e/c43c7e353afd845505928505987bc629.jpg" },
+    { "nom": "Tacos poulet", "prix": 2000, "image": "https://i.pinimg.com/736x/7e/61/94/7e6194643c99aab4f19d62883fbe5933.jpg" }
+  ],
+  "traiteur": [
+    { "nom": "Plateau apéritif", "prix": 8000, "image": "https://i.pinimg.com/736x/0a/24/8e/0a248e213014d1e5c0e1aa42d3c5d6c7.jpg" },
+    { "nom": "Buffet 10 personnes", "prix": 25000, "image": "https://i.pinimg.com/1200x/01/11/47/011147820f5d2ab66edd84801bc0a0f1.jpg" }
+  ]
+}

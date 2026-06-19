@@ -1,0 +1,45 @@
+{
+  "comptes": [
+    {
+      "prenom": "Idrissa",
+      "nom": "Diouf",
+      "email": "dioufidrissaa@gmail.com",
+      "telephone": "762105745",
+      "mdp": "Idriss",
+      "id": "CSCC6ZA5Jpc"
+    },
+    {
+      "prenom": "Idy",
+      "nom": "df",
+      "email": "idy@gmail.com",
+      "telephone": "9999",
+      "mdp": "Idriss",
+      "id": "TDR4fCh2B9o"
+    },
+    {
+      "prenom": "Fanta",
+      "nom": "sano",
+      "email": "sano@gmail.com",
+      "telephone": "9999",
+      "mdp": "Idriss",
+      "id": "ICl1llNAV1Q"
+    },
+    {
+      "prenom": "Idrisa",
+      "nom": "Duf",
+      "email": "sna@gmail.com",
+      "telephone": "762105745",
+      "mdp": "Idriss",
+      "id": "O0acZW-5cqI"
+    },
+    {
+      "prenom": "drissa",
+      "nom": "iouf",
+      "email": "a@gmail.com",
+      "telephone": "762105745",
+      "mdp": "Idriss",
+      "id": "HSfEypvx_kg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

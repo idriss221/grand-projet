@@ -1,0 +1,32 @@
+{
+  "restaurant": "LekiFy",
+  "slogan": "Vos envies, livrées, en un clic",
+  "intro": "Bienvenue à LekiFy! <br> Parceque chaque repas est un moment de plaisir. LekiFy vous rapproche de vos saveurs <br> préférées. Découvrez une large sélection de plats. fast-foods, patisseries, glaces et boissons <br> préparés avec soin par les meilleurs restaurants et artisans de chez vous. <br> Commandez en quelques clics; faites-vous livrer rapidement et savourez sans attendre <br>LekiFy, vos envies livrées à votre porte.",
+  "categories": [
+    {
+      "id": "patisserie",
+      "name": "Patisserie",
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80"
+    },
+    {
+      "id": "glace",
+      "name": "Glace",
+      "image": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=600&q=80"
+    },
+    {
+      "id": "pizzeria",
+      "name": "Pizzeria",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80"
+    },
+    {
+      "id": "fastfood",
+      "name": "Fast food",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80"
+    },
+    {
+      "id": "traiteur",
+      "name": "Traiteur",
+      "image": "https://i.pinimg.com/736x/b6/d2/68/b6d2682d269ee321f50092a072fe7696.jpg"
+    }
+  ]
+}

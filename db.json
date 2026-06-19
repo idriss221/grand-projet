@@ -1,0 +1,37 @@
+{
+  "comptes": [
+    {
+      "prenom": "issa",
+      "nom": "Diouf",
+      "email": "kk@gmail.com",
+      "telephone": "762105745",
+      "mdp": "Idriss",
+      "id": "IWTxTbJzUcA"
+    },
+    {
+      "prenom": "marieme",
+      "nom": "diouf",
+      "email": "marieme@gmail.com",
+      "telephone": "99999999",
+      "mdp": "Idriss",
+      "id": "JAyXO3jKeLM"
+    },
+    {
+      "prenom": "Idrissa",
+      "nom": "Diouf",
+      "email": "dioufidrissaa@gmail.com",
+      "telephone": "762105745",
+      "mdp": "Idriss",
+      "id": "05hsQWMtYl8"
+    },
+    {
+      "prenom": "fff",
+      "nom": "fff",
+      "email": "fa@gmail.com",
+      "telephone": "770673233",
+      "mdp": "Idriss",
+      "id": "9zsd_vOETZ0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

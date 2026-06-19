@@ -1,0 +1,92 @@
+
+.mai {
+    position: fixed;
+    top: 80px;
+    bottom: 50px;
+    left: 0;
+    right: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    padding: 12px 12px 28px;
+}
+
+.decr1 {
+    background: linear-gradient(135deg, rgba(171, 66, 0, 0.92), rgba(38, 16, 0, 0.94));
+    border-radius: 24px;
+    padding: 16px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.decr11 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(2.3rem, 5vw, 4.2rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    color: #fff;
+}
+
+.decr12 {
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: clamp(1rem, 2vw, 1.08rem);
+    line-height: 1.75;
+    color: #fff7f1;
+}
+
+.grid1 {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(40, 1fr);
+    width: min(1100px, 100%);
+    min-height: 92vh;
+    margin: 0 auto;
+    gap: 14px;
+    padding-bottom: 18px;
+}
+
+.grid1 > div {
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.grid1 > div:hover {
+    transform: scale(1.02);
+}
+
+.gd1, .gd2, .gd5, .gd6, .gd9 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #261000, #3b1908);
+    color: #fff;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    letter-spacing: 0.02em;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+}
+
+.gd3, .gd4, .gd7, .gd8, .gd10 {
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.gd1{ grid-column: 2/6; grid-row: 2/4; }
+.gd2{ grid-column: 7/11; grid-row: 2/4; }
+.gd3{ grid-column: 2/6; grid-row: 4/14; }
+.gd4{ grid-column: 7/11; grid-row: 4/14; }
+.gd5{ grid-column: 2/6; grid-row: 15/17; }
+.gd6{ grid-column: 7/11; grid-row: 15/17; }
+.gd7{ grid-column: 2/6; grid-row: 17/27; }
+.gd8{ grid-column: 7/11; grid-row: 17/27; }
+.gd9{ grid-column: 4/9; grid-row: 28/30; }
+.gd10{ grid-column: 4/9; grid-row: 30/40; }

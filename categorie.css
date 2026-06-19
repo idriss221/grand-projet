@@ -1,0 +1,103 @@
+
+.mai0 {
+    position: fixed;
+    top: 80px;
+    bottom: 50px;
+    left: 0;
+    right: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    padding: 12px 12px 28px;
+}
+
+.decr10 {
+    background: linear-gradient(135deg, rgba(171, 66, 0, 0.92), rgba(38, 16, 0, 0.94));
+    border-radius: 24px;
+    padding: 16px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.decr110 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(2.3rem, 5vw, 4.2rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    color: #fff;
+    text-transform: capitalize;
+}
+
+.retour-btn {
+    margin-bottom: 12px;
+    background: #261000;
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-weight: 600;
+    width: min(1100px, 100%);
+    margin: 0 auto 12px;
+    display: block;
+}
+
+.grid-produits {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 14px;
+    width: min(1100px, 100%);
+    margin: 12px auto 0;
+}
+
+.carte-produit {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+    display: flex;
+    flex-direction: column;
+}
+
+.carte-produit .image-produit {
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+}
+
+.carte-produit .infos-produit {
+    padding: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.carte-produit .nom-produit {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.carte-produit .prix-produit {
+    color: #AB4200;
+    font-weight: 700;
+}
+
+.carte-produit .btn-ajouter {
+    margin-top: 6px;
+    background: #261000;
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    padding: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.carte-produit .btn-ajouter:hover {
+    background: #AB4200;
+}
